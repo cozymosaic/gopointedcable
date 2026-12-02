@@ -19,15 +19,33 @@ void min_of_two() {
     (void)m;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int calm_thorn();
-extern "C" void mellow_fjord();
-extern "C" void frost_thorn();
+extern "C" void still_canyon();
+extern "C" void calm_maple();
 
 int main() {
     absolute_diff();
     double_value();
     min_of_two();
-    mellow_fjord();
-    frost_thorn();
+    factorial_sum();
+    divisor_count();
+    still_canyon();
+    calm_maple();
     return calm_thorn();
 }
