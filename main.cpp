@@ -35,9 +35,28 @@ void divisor_count() {
     (void)count;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int calm_thorn();
-extern "C" void still_canyon();
-extern "C" void calm_maple();
+extern "C" void golden_compass();
+extern "C" void golden_maple();
+extern "C" void frost_prism();
+extern "C" void amber_compass();
 
 int main() {
     absolute_diff();
@@ -45,7 +64,11 @@ int main() {
     min_of_two();
     factorial_sum();
     divisor_count();
-    still_canyon();
-    calm_maple();
+    count_bits();
+    reverse_text();
+    golden_compass();
+    golden_maple();
+    frost_prism();
+    amber_compass();
     return calm_thorn();
 }
