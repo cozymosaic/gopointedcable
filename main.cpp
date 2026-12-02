@@ -7,13 +7,6 @@ void absolute_diff() {
     (void)diff;
 }
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void double_value() {
     int x = 21;
     int doubled = x * 2;
@@ -27,15 +20,14 @@ void min_of_two() {
 }
 
 extern "C" int calm_thorn();
-extern void still_haven();
-extern void hidden_maple();
+extern "C" void mellow_fjord();
+extern "C" void frost_thorn();
 
 int main() {
     absolute_diff();
-    factorial_sum();
     double_value();
     min_of_two();
-    still_haven();
-    hidden_maple();
+    mellow_fjord();
+    frost_thorn();
     return calm_thorn();
 }
