@@ -52,11 +52,25 @@ void reverse_text() {
     (void)rev;
 }
 
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int calm_thorn();
-extern "C" void golden_compass();
-extern "C" void golden_maple();
-extern "C" void frost_prism();
-extern "C" void amber_compass();
+extern "C" void brisk_signal();
+extern "C" void lucid_marble();
 
 int main() {
     absolute_diff();
@@ -66,9 +80,9 @@ int main() {
     divisor_count();
     count_bits();
     reverse_text();
-    golden_compass();
-    golden_maple();
-    frost_prism();
-    amber_compass();
+    parity_count();
+    leading_zeros();
+    brisk_signal();
+    lucid_marble();
     return calm_thorn();
 }
