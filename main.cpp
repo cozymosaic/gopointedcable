@@ -68,9 +68,27 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
 extern "C" int calm_thorn();
-extern "C" void brisk_signal();
-extern "C" void lucid_marble();
+extern "C" void lunar_vale();
+extern "C" void clever_spruce();
+extern "C" void verdant_delta();
 
 int main() {
     absolute_diff();
@@ -82,7 +100,10 @@ int main() {
     reverse_text();
     parity_count();
     leading_zeros();
-    brisk_signal();
-    lucid_marble();
+    greatest_divisor();
+    integer_sqrt();
+    lunar_vale();
+    clever_spruce();
+    verdant_delta();
     return calm_thorn();
 }
